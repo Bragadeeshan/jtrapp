@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- This tells the browser how to read characters (important for languages/emojis) -->
+    <meta charset="UTF-8" />
+
+    <!-- Makes the page scale correctly on phones -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Joke Robot</title>
+
+    <!-- Connects your CSS file to this HTML page -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- A centered container for our UI -->
+    <main class="app">
+      <h1>🤖 Joke Robot</h1>
+
+      <p class="hint">Click the button to get a random joke. Later, the robot will speak it.</p>
+
+      <!-- Voice/Language controls (we’ll populate voices later) -->
+      <label class="label" for="voiceSelect">Voice / Accent</label>
+      <select id="voiceSelect" class="select">
+        <option value="">Loading voices…</option>
+      </select>
+
+      <!-- Button to generate a joke -->
+      <button id="jokeBtn" class="btn">Tell me a joke</button>
+      <!-- mic button  -->
+       <button id="speakBtn" class="btn"> 🎙️ Say " Tell me a Joke "</button>
+       <p id="statusText" class="hint"></p>
+
+      <!-- Where the joke text will appear -->
+      <section class="card">
+        <h2 class="cardTitle">Joke</h2>
+        <p id="jokeText" class="jokeText">Press the button to generate a joke.</p>
+      </section>
+    </main>
+
+    <!-- Connects your JavaScript file (placed at the end so HTML loads first) -->
+    <script src="app.js"></script>
+  </body>
+</html>
